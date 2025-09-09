@@ -1,0 +1,8 @@
+Purpose: Lists the Python dependencies for the project. Flask must be installed for the app to run.
+
+Flask==2.3.2
+
+
+Message when installing dependencies:
+
+pip install -r requirements.txt
